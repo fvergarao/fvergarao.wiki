@@ -6,6 +6,15 @@ Función que permite visualizar el mes y la cantidad de días restantes para el 
 
 * Libreria (Python) : datetime
 
+----
+import datetime
+----
+
 
 ## Ejemplo
+
+----
+simple_func(day/month/year)
+----
+
 
