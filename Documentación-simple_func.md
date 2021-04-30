@@ -4,6 +4,8 @@ Función que permite visualizar el mes y la cantidad de días restantes para el 
 
 ## Dependencias
 
-* Libreria : datetime
+* Libreria (Python) : datetime
 
+
+## Ejemplo
 
