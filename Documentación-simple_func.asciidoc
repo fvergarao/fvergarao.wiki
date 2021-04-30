@@ -47,9 +47,27 @@ En el Ejemplo 2 el resultado es similar al anterior con la diferencia el número
 
 
 ## Código Fuente
+----
+# Se define la función simple_func en la que a través de la sentencia split utiliza el caracter "/" como separador de cada valor 
+# asociado al día, el mes y el año.
 
-El código fuente de la función simple_func se encuentra https://gist.github.com/fvergarao/707476cd9c781316c91fddf8c2023515[aquí]
+def simple_func(fecha: str ) -> int:
+  day, month, year = fecha.split("/")
 
+# Ésta declaración permite asignar a la variable today la fecha actual
+today = datetime.datetime.today()
+
+# Crea un objeto datetime a partir de una cadena que representa una fecha y hora junto con una cadena de formato
+bday = datetime.datetime.strptime(f"{day}/{month}/{today.year}", '%d/%m/%Y')
+
+# Se imprime el texto y el contenido de la variable bday.strftime indicando el nombre del mes que es debidamente 
+# formateado mediante el código %B
+print(f"Su cumpleaños es en {bday.strftime('%B')}")
+
+# Muestra el resultado de la resta entre el dia y mes de nacimiento y la fecha actual       
+return (bday - today).days
+----
+El código fuente de la función simple_func se encuentra también https://gist.github.com/fvergarao/707476cd9c781316c91fddf8c2023515[aquí]
 
 ## Funciones relacionadas
 
