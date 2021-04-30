@@ -23,4 +23,5 @@ simple_func(day/month/year)
 El código fuente de la función simple_func se encuentra https://gist.github.com/fvergarao/707476cd9c781316c91fddf8c2023515[aquí]
 
 
+## Funciones relacionadas
 
