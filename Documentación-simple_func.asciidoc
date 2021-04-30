@@ -11,12 +11,40 @@ import datetime
 ----
 
 
-## Ejemplo
+## Sintaxis
 
 ----
-simple_func(day/month/year)
+simple_func("day/month/year")
 
 ----
+### Ejemplo de uso
+
+Se debe ingresar la fecha de nacimiento dentro del paréntesis de la función, la que tiene que ser especificada dentro de las comillas (" ") y separadas por el caracter "/", tal como se muestra a continuación:
+
+##### Ejemplo 1
+----
+simple_func("19/08/1978")
+----
+----
+Su cumpleaños es en August
+110
+----
+
+
+
+##### Ejemplo 2
+----
+simple_func("22/04/1982")
+----
+----
+Su cumpleaños es en April
+-9
+----
+
+En el Ejemplo 1 se especifica, en formato numérico, una fecha que está próxima a celebrarse. El resultado desplegado por pantalla corresponde al mes expresado en palabras (en inglés) y la cantidad de días que faltan para el cumpleaños en formato numérico a partir de la fecha actual.
+
+En el Ejemplo 2 el resultado es similar al anterior con la diferencia el número de días que son desplegados en pantalla corresponde a la cantidad de días que se cumplieron a partir de la fecha actual en la que se genera la consulta que es expresado, en este caso, en negativo.
+
 
 ## Código Fuente
 
