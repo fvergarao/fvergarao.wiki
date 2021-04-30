@@ -25,10 +25,7 @@ Se debe ingresar la fecha de nacimiento dentro del paréntesis de la función, l
 ----
 simple_func("19/08/1978")
 ----
-----
-Su cumpleaños es en August
-110
-----
+image::https://github.com/fvergarao/fvergarao/blob/main/simple_func_august.PNG[Resultado]
 
 
 
@@ -36,10 +33,7 @@ Su cumpleaños es en August
 ----
 simple_func("22/04/1982")
 ----
-----
-Su cumpleaños es en April
--9
-----
+image::https://github.com/fvergarao/fvergarao/blob/main/simple_func_april.PNG[Resultado]
 
 En el Ejemplo 1 se especifica, en formato numérico, una fecha que está próxima a celebrarse. El resultado desplegado por pantalla corresponde al mes expresado en palabras (en inglés) y la cantidad de días que faltan para el cumpleaños en formato numérico a partir de la fecha actual.
 
